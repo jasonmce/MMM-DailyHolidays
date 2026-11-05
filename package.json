@@ -1,0 +1,33 @@
+{
+  "name": "mmm-dailyholidays",
+  "version": "1.0.0",
+  "description": "Today's and tomorrow's holidays for MagicMirror\u00b2, powered by Checkiday's iCal feed.",
+  "main": "node_helper.js",
+  "license": "MIT",
+  "author": "Jason McEachen",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jasonmce/MMM-DailyHolidays.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jasonmce/MMM-DailyHolidays/issues"
+  },
+  "homepage": "https://github.com/jasonmce/MMM-DailyHolidays#readme",
+  "keywords": [
+    "magicmirror",
+    "magicmirror-module",
+    "holidays",
+    "calendar",
+    "checkiday"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "check": "node --check MMM-DailyHolidays.js && node --check node_helper.js"
+  },
+  "dependencies": {
+    "node-ical": "0.27.3"
+  }
+}
