@@ -54,8 +54,6 @@ Module.register("MMM-DailyHolidays", {
 
   getDom() {
     const wrapper = document.createElement("div");
-    wrapper.style.maxWidth = "400px";
-    wrapper.style.whiteSpace = "normal";
     ["TODAY", "TOMORROW"].forEach((label, index) => {
       const line = document.createElement("div");
       line.className = index === 0 ? "small bright" : "xsmall dimmed";
